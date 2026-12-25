@@ -1,44 +1,152 @@
+\<!DOCTYPE html>
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="LexBridge is a student-led platform exploring Indian law, criminal justice, criminology and legal awareness.">
-<title>LexBridge | Understanding Indian Law</title>
-<link rel="stylesheet" href="styles.css">
-</head>
+\<html lang="en"> \<head> \<meta charset="UTF-8"> \<meta name="viewport" content="width=device-width, initial-scale=1.0"> \<meta name="description" content="LexBridge — Explore Indian law, criminal justice, criminology and legal awareness."> \<title>LexBridge | The World of Indian Law\</title>
 
-<body>
+\<style> @import url('[https://fonts.googleapis.com/css2?family=DM+Sans\:wght@400;500;600;700&family=Playfair+Display\:wght@500;600;700&display=swap](https://fonts.googleapis.com/css2?family=DM+Sans\:wght@400;500;600;700\&family=Playfair+Display\:wght@500;600;700\&display=swap)');  \:root {     --navy:#101c32;     --gold:#d5b16e;     --cream:#f8f6f1;     --white:#fff;     --muted:#687386; }  \* {margin:0;padding:0;box-sizing\:border-box;scroll-behavior\:smooth;}  body {     font-family:'DM Sans',sans-serif;     background\:var(--cream);     color:#26344a;     line-height:1.7; }  header {     background\:var(--navy);     padding:18px 7%;     display\:flex;     justify-content\:space-between;     align-items\:center;     position\:sticky;     top:0;     z-index:1000;     box-shadow:0 4px 20px #0002; }  .logo {     font-family:'Playfair Display',serif;     color\:white;     font-size:27px;     letter-spacing:3px;     font-weight\:bold; }  .logo span {color\:var(--gold);}  nav {display\:flex;gap:23px;flex-wrap\:wrap;}  nav a {     color:#e3e7ef;     text-decoration\:none;     font-size:13px;     transition:.3s; }  nav a\:hover {color\:var(--gold);}  .hero {     min-height:650px;     background\:linear-gradient(110deg,#0b172b 5%,#172d4b 100%);     display\:flex;     align-items\:center;     padding:90px 10%;     color\:white;     position\:relative;     overflow\:hidden; }  .hero\:after {     content:"§";     position\:absolute;     right:8%;     top:4%;     font-family\:Georgia,serif;     font-size:430px;     color:#ffffff08; }  .hero-content {max-width:760px;z-index:1;}  .tag {     color\:var(--gold);     letter-spacing:4px;     font-size:12px;     font-weight\:bold; }  .hero h1 {     font-family:'Playfair Display',serif;     font-size\:clamp(45px,7vw,82px);     line-height:1.12;     margin:25px 0; }  .hero h1 span {color\:var(--gold);}  .hero p {     color:#cbd4e2;     max-width:600px;     font-size:17px;     margin-bottom:35px; }  .btn {     display\:inline-block;     background\:var(--gold);     color\:var(--navy);     padding:14px 27px;     text-decoration\:none;     font-weight\:bold;     transition:.3s; }  .btn\:hover {background\:white;transform\:translateY(-3px);}  section {padding:90px 9%;}  .section-title {text-align\:center;margin-bottom:45px;}  .section-title small {     color:#a27d3e;     letter-spacing:3px;     font-weight\:bold; }  .section-title h2 {     font-family:'Playfair Display',serif;     font-size\:clamp(30px,4vw,45px);     color\:var(--navy);     margin:12px 0; }  .section-title p {color\:var(--muted);}  .about {     max-width:850px;     margin\:auto;     text-align\:center;     font-size:17px;     color\:var(--muted); }  .topics {background:#eeece5;}  .grid {     display\:grid;     grid-template-columns\:repeat(3,1fr);     gap:25px; }  .card {     background\:white;     padding:35px 30px;     border-bottom:4px solid transparent;     box-shadow:0 8px 30px #172d4b0a;     transition:.3s; }  .card\:hover {     transform\:translateY(-8px);     border-color\:var(--gold); }  .icon {font-size:32px;margin-bottom:15px;}  .card h3 {     font-family:'Playfair Display',serif;     font-size:24px;     color\:var(--navy);     margin-bottom:12px; }  .card p {color\:var(--muted);font-size:14px;}  .card a {     display\:inline-block;     margin-top:20px;     color:#987333;     text-decoration\:none;     font-weight\:bold; }  .feature {     background\:var(--navy);     color\:white;     text-align\:center; }  .feature h2 {     font-family:'Playfair Display',serif;     font-size\:clamp(30px,5vw,48px);     margin:20px auto;     max-width:800px; }  .feature p {color:#cbd4e2;}  .articles {background:#f8f6f1;}  .article {     background\:white;     padding:30px;     margin-bottom:18px;     border-left:4px solid var(--gold); }  .article h3 {     font-family:'Playfair Display',serif;     font-size:23px;     color\:var(--navy);     margin-bottom:8px; }  .article p {color\:var(--muted);}  .sources {     background:#eeece5;     text-align\:center; }  .source-links {     display\:flex;     justify-content\:center;     gap:20px;     flex-wrap\:wrap;     margin-top:25px; }  .source-links a {     color:#8b682e;     font-weight\:bold; }  footer {     background:#091426;     color\:white;     text-align\:center;     padding:55px 8%; }  footer p {color:#aeb9c9;font-size:13px;margin-top:12px;}  footer .logo {margin-bottom:15px;}  .disclaimer {max-width:700px;margin:20px auto;}  @media(max-width:850px) {     header {flex-direction\:column;gap:15px;}     nav {justify-content\:center;gap:13px;}     .grid {grid-template-columns\:repeat(2,1fr);} }  @media(max-width:550px) {     .grid {grid-template-columns:1fr;}     section {padding:65px 7%;}     .hero {padding:75px 7%;min-height:550px;}     nav a {font-size:12px;} } \</style>
 
-<header>
-    <div class="logo">LEX<span>BRIDGE</span></div>
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="explore.html">Explore Law</a>
-        <a href="criminal-law.html">Criminal Law</a>
-        <a href="criminology.html">Criminology</a>
-        <a href="rights.html">Know Your Rights</a>
-        <a href="journal.html">Journal</a>
-        <a href="assistant.html">Legal Assistant</a>
-        <a href="about.html">About</a>
-    </nav>
-</header>
+\</head>
 
-<section class="hero">
-    <div class="hero-content">
-        <p class="eyebrow">A STUDENT-LED INDIAN LEGAL KNOWLEDGE PLATFORM</p>
-        <h1>Understand the Law.<br><span>Know Your Rights.</span></h1>
-        <p class="hero-text">
-            Making Indian law, criminal justice and legal awareness
-            easier to understand through accessible knowledge and research.
+\<body>
+
+\<header>     \<div class="logo">LEX\<span>BRIDGE\</span>\</div>     \<nav>         \<a href="#home">Home\</a>         \<a href="#about">About\</a>         \<a href="#explore">Explore Law\</a>         \<a href="#criminal">Criminal Law\</a>         \<a href="#criminology">Criminology\</a>         \<a href="#rights">Rights\</a>         \<a href="#journal">Journal\</a>     \</nav> \</header>
+
+\<div class="hero" id="home">     \<div class="hero-content">         \<div class="tag">A STUDENT-LED INDIAN LEGAL KNOWLEDGE PLATFORM\</div>         \<h1>Understand the Law.\<br>\<span>Discover Justice.\</span>\</h1>         \<p>             Explore the fascinating world of Indian law, criminal justice,             constitutional rights and criminology. Knowledge is the first             step towards awareness.         \</p>         \<a href="#explore" class="btn">Explore LexBridge →\</a>     \</div> \</div>
+
+\<section id="about">     \<div class="section-title">         \<small>OUR PURPOSE\</small>         \<h2>Bridging Law and Society\</h2>     \</div>     \<div class="about">         LexBridge is an independent student-led platform dedicated to         making Indian legal knowledge easier to explore and understand.         From the Constitution to criminal justice, our aim is to encourage         curiosity, awareness, research and informed discussions about law.     \</div> \</section>
+
+\<section class="topics" id="explore">     \<div class="section-title">         \<small>EXPLORE THE KNOWLEDGE HUB\</small>         \<h2>Discover the World of Law\</h2>         \<p>Explore different dimensions of the Indian legal system.\</p>     \</div>
+
+```
+<div class="grid">
+
+    <div class="card" id="criminal">
+        <div class="icon">⚖️</div>
+        <h3>Criminal Law</h3>
+        <p>
+            Discover criminal offences, legal principles, criminal
+            procedures and the framework of India's justice system.
         </p>
-        <a href="explore.html" class="button">Explore the Legal World →</a>
+        <a href="#journal">Discover more →</a>
     </div>
-</section>
 
-<section class="intro">
-    <p class="eyebrow">WELCOME TO LEXBRIDGE</p>
-    <h2>Bridging the Gap Between Law and People</h2>
+    <div class="card" id="criminology">
+        <div class="icon">🔍</div>
+        <h3>Criminology</h3>
+        <p>
+            Explore theories of crime, human behaviour, crime prevention
+            and the relationship between crime and society.
+        </p>
+        <a href="#journal">Discover more →</a>
+    </div>
+
+    <div class="card" id="rights">
+        <div class="icon">📜</div>
+        <h3>Constitutional Rights</h3>
+        <p>
+            Understand the Indian Constitution, Fundamental Rights,
+            equality, liberty and constitutional protections.
+        </p>
+        <a href="#sources">Discover more →</a>
+    </div>
+
+    <div class="card">
+        <div class="icon">🏛️</div>
+        <h3>Indian Judiciary</h3>
+        <p>
+            Learn about the Supreme Court, High Courts, subordinate
+            courts and the structure of the Indian judiciary.
+        </p>
+        <a href="#sources">Discover more →</a>
+    </div>
+
+    <div class="card">
+        <div class="icon">🧠</div>
+        <h3>Legal Research</h3>
+        <p>
+            Explore legal concepts, landmark judgments, legislation
+            and research-based perspectives.
+        </p>
+        <a href="#journal">Discover more →</a>
+    </div>
+
+    <div class="card">
+        <div class="icon">🌍</div>
+        <h3>Law and Society</h3>
+        <p>
+            Understand how laws influence communities, institutions,
+            social justice and everyday life.
+        </p>
+        <a href="#journal">Discover more →</a>
+    </div>
+
+</div>
+```
+
+\</section>
+
+\<section class="feature">
+&#x20;   \<div class="tag">THE LEXBRIDGE PHILOSOPHY\</div>
+&#x20;   \<h2>Justice begins with understanding.\</h2>
+&#x20;   \<p>Making legal knowledge accessible, one concept at a time.\</p>
+\</section>
+
+\<section class="articles" id="journal">
+&#x20;   \<div class="section-title">
+&#x20;       \<small>THE LEXBRIDGE JOURNAL\</small>
+&#x20;       \<h2>Ideas. Research. Perspectives.\</h2>
+&#x20;       \<p>A space for exploring legal ideas and Indian law.\</p>
+&#x20;   \</div>
+
+```
+<div class="article">
+    <h3>Understanding the Indian Constitution</h3>
     <p>
-        Law influences almost every part of our lives, yet
+        Explore the role, structure and importance of the Constitution
+        in India's democratic framework.
+    </p>
+</div>
+
+<div class="article">
+    <h3>Understanding Criminal Justice in India</h3>
+    <p>
+        Discover the institutions and legal principles that form
+        India's criminal justice system.
+    </p>
+</div>
+
+<div class="article">
+    <h3>Why Legal Awareness Matters</h3>
+    <p>
+        Explore how public understanding of law contributes to
+        informed communities and responsible citizenship.
+    </p>
+</div>
+
+<p style="text-align:center;color:#687386;margin-top:20px;">
+    Original research articles and publications will be added here.
+</p>
+```
+
+\</section>
+
+\<section class="sources" id="sources">
+&#x20;   \<div class="section-title">
+&#x20;       \<small>TRUSTED LEGAL RESOURCES\</small>
+&#x20;       \<h2>Explore Official Sources\</h2>
+&#x20;       \<p>Start your legal research with authoritative Indian institutions.\</p>
+&#x20;   \</div>
+
+```
+<div class="source-links">
+    <a href="https://www.indiacode.nic.in/" target="_blank" rel="noopener">India Code ↗</a>
+    <a href="https://www.sci.gov.in/" target="_blank" rel="noopener">Supreme Court of India ↗</a>
+    <a href="https://doj.gov.in/" target="_blank" rel="noopener">Department of Justice ↗</a>
+    <a href="https://nalsa.gov.in/" target="_blank" rel="noopener">NALSA ↗</a>
+</div>
+```
+
+\</section>
+
+\<footer>     \<div class="logo">LEX\<span>BRIDGE\</span>\</div>     \<p>Exploring Indian Law. Encouraging Legal Awareness.\</p>     \<p class="disclaimer">         LexBridge is an independent educational project.         Its content is intended for general legal awareness and education,         not as legal advice. Always verify current laws and consult a         qualified legal professional for specific legal matters.     \</p>     \<p>© 2026 LexBridge | All Rights Reserved\</p> \</footer>
+
+\</body> \</html>
